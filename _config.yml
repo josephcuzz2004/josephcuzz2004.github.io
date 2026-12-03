@@ -24,11 +24,11 @@ repository               : "josephcuzz2004/josephcuzz2004.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Joseph Cuzzupoli (Spec. Hons. B.Sc Physics)"
+  name             : "Joseph Cuzzupoli (MSc Candiate, Physics)"
   pronouns         : # example: "she/her"  
-  bio              : "Physics student with experience in the field of experimental atomic physics and quantum optics, with deep skills in applied computational data analysis"
+  bio              : "Physics MSc candiate specializing in the field of experimental quantum optics, with deep skills in applied computational data analysis"
   location         : "Toronto, Ontario"
-  employer         : "York University"
+  employer         : "University of Toronto"
   uri              : # URL
   email            : "josephcuzz2004@gmail.com" 
 
