@@ -10,14 +10,34 @@ redirect_from:
 {% include base_path %}
 
 ## Education
+**Master's of Science in Physics**  
+University of Toronto - *Expected August 2027*
 **Specialized Honors B.Sc. in Physics**  
-York University - *Expected April 2026*
+York University - *April 2026* - GPA: 8.81/9.00
 
 ---
 
 ## Research Experience
+###**Graduate Student Researcher, Quantum Optics**
+**Quantum Gas Microscopy of Ultracold Atoms in Optical Lattices**
+Apr 2026-Present
 
-### Quantum Optics - University of Toronto  
+- Develop Python-based numerical simulations to model optical
+lattice configurations and evaluate system performance across
+experimentally relevant parameter spaces.
+- Build computational workflows to perform parameter sweeps,
+compare candidate configurations, and identify regimes satisfying
+specified experimental constraints.
+- Apply numerical optimization and quantitative modeling to
+evaluate lattice geometry, trapping potentials, and experimental
+performance.
+- Process experimental atomic-physics measurement data using
+Python-based data-analysis workflows to extract quantitative
+system characteristics and assess experimental behavior.
+- Translate simulation and data-analysis results into experimentally
+implementable design parameters for a tunable optical lattice.
+
+### Undergraduate Research: Quantum Optics - University of Toronto  
 **Optical Box Trap for Ultracold Quantum Gases**  
 *Apr 2025 – Sep 2025*
 
@@ -31,7 +51,7 @@ York University - *Expected April 2026*
 
 ---
 
-### Experimental Atomic Physics - York University  
+### Undergraduate Research: Experimental Atomic Physics - York University  
 **Laser Intensity Stabilization Feedback System**  
 *Apr 2024 – Sep 2024*
 
