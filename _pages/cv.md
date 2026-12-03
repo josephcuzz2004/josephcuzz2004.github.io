@@ -21,7 +21,7 @@ York University - *April 2026* - GPA: 8.81/9.00
 ## Research Experience
 ### Graduate Student Researcher, Quantum Optics
 **Quantum Gas Microscopy of Ultracold Atoms in Optical Lattices**
-*_Apr 2026 - Present_
+*Apr 2026 - Present*
 
 - Develop Python-based numerical simulations to model optical
 lattice configurations and evaluate system performance across
