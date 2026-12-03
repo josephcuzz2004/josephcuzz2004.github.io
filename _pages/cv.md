@@ -113,6 +113,9 @@ implementable design parameters for a tunable optical lattice.
 ---
 
 ## Teaching & Outreach
+**Teaching Assistant**  
+*Sept 2026 – Present*  
+- Supported running practical labs, grading assessments and proctoring exams for students in the first-year physics courses PHY131/PHY132
 
 **Private University Physics Tutor**  
 *Jan 2025 – Apr 2025*  
