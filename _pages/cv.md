@@ -12,6 +12,7 @@ redirect_from:
 ## Education
 **Master's of Science in Physics**  
 University of Toronto - *Expected August 2027*
+
 **Specialized Honors B.Sc. in Physics**  
 York University - *April 2026* - GPA: 8.81/9.00
 
